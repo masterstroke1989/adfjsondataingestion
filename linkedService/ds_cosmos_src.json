@@ -1,0 +1,30 @@
+{
+	"name": "ds_cosmos_src",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"parameters": {
+			"customers": {
+				"type": "string",
+				"defaultValue": "@dataset().customers"
+			},
+			"orders": {
+				"type": "string",
+				"defaultValue": "@dataset().orders"
+			},
+			"payments": {
+				"type": "string",
+				"defaultValue": "@dataset().payments"
+			},
+			"products": {
+				"type": "string",
+				"defaultValue": "@dataset().product"
+			}
+		},
+		"annotations": [],
+		"type": "CosmosDb",
+		"typeProperties": {
+			"connectionString": "AccountEndpoint=https://learning-cosmosdb-2026.documents.azure.com:443/;Database=Customers;",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDcxQTIwNDY2LUY1NzYtNDk4Ni1BRTM4LTE3NjY5QTlDOTdGNF82N2Q2OGZhNS0wYzc0LTQyNWEtYmEwNC0wYWQzZTJlODUzMjAiDQp9"
+		}
+	}
+}
