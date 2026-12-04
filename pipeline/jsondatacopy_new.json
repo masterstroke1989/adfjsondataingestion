@@ -86,18 +86,22 @@
 				"type": "array",
 				"defaultValue": [
 					{
+						"database": "Customers",
 						"source": "customers-container",
 						"sink": "customers"
 					},
 					{
+						"database": "Orders",
 						"source": "orders-container",
 						"sink": "orders"
 					},
 					{
+						"database": "Payments",
 						"source": "payments-container",
-						"sink": "payments"
+						"sink": "payment"
 					},
 					{
+						"database": "Products",
 						"source": "product-container",
 						"sink": "products"
 					}
