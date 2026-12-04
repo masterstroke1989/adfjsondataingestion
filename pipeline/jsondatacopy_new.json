@@ -98,7 +98,7 @@
 					{
 						"database": "Payments",
 						"source": "payments-container",
-						"sink": "payment"
+						"sink": "payments"
 					},
 					{
 						"database": "Products",
