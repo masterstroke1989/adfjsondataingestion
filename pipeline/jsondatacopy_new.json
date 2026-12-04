@@ -53,7 +53,10 @@
 											"value": "@item().source",
 											"type": "Expression"
 										},
-										"databaseName": "@dataset().databaseName"
+										"databaseName": {
+											"value": "@item().databaseName",
+											"type": "Expression"
+										}
 									}
 								}
 							],
