@@ -34,6 +34,29 @@
 				}
 			}
 		],
+		"parameters": {
+			"copyConfig": {
+				"type": "array",
+				"defaultValue": [
+					{
+						"source": "customers-container",
+						"sink": "customers"
+					},
+					{
+						"source": "orders-container",
+						"sink": "orders"
+					},
+					{
+						"source": "payments-container",
+						"sink": "payment"
+					},
+					{
+						"source": "product-container",
+						"sink": "products"
+					}
+				]
+			}
+		},
 		"annotations": []
 	}
 }
