@@ -1,0 +1,44 @@
+{
+	"name": "jsondatacopy_new",
+	"properties": {
+		"activities": [
+			{
+				"name": "ForEach1",
+				"type": "ForEach",
+				"dependsOn": [],
+				"userProperties": [],
+				"typeProperties": {
+					"items": {
+						"value": "@pipeline().parameters.copyConfig",
+						"type": "Expression"
+					},
+					"batchCount": 4
+				}
+			}
+		],
+		"parameters": {
+			"copyConfig": {
+				"type": "array",
+				"defaultValue": [
+					{
+						"source": "customers-container",
+						"sink": "customers"
+					},
+					{
+						"source": "orders-container",
+						"sink": "orders"
+					},
+					{
+						"source": "payments-container",
+						"sink": "payment"
+					},
+					{
+						"source": "product-container",
+						"sink": "products"
+					}
+				]
+			}
+		},
+		"annotations": []
+	}
+}
