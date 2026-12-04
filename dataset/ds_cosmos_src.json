@@ -15,7 +15,7 @@
 		"type": "CosmosDbSqlApiCollection",
 		"schema": {},
 		"typeProperties": {
-			"collectionName": "customers-container"
+			"collectionName": "@dataset().containerName"
 		}
 	}
 }
