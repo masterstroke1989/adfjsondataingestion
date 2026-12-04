@@ -1,15 +1,9 @@
 {
-	"name": "CosmosDbNoSqlContainer1",
+	"name": "ds_cosmos_src",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "ds_cosmos_src",
-			"type": "LinkedServiceReference",
-			"parameters": {
-				"customers": "@dataset().customers",
-				"orders": "@dataset().orders",
-				"payments": "@dataset().payments",
-				"products": "@dataset().product"
-			}
+			"type": "LinkedServiceReference"
 		},
 		"parameters": {
 			"containerName": {
