@@ -5,7 +5,7 @@
 		"parameters": {
 			"databaseName": {
 				"type": "String",
-				"defaultValue": "@dataset().databaseName"
+				"defaultValue": "@{linkedService().databaseName}"
 			}
 		},
 		"annotations": [],
