@@ -3,7 +3,19 @@
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "ds_cosmos_src",
-			"type": "LinkedServiceReference"
+			"type": "LinkedServiceReference",
+			"parameters": {
+				"customers": "@dataset().customers",
+				"orders": "@dataset().orders",
+				"payments": "@dataset().payments",
+				"products": "@dataset().product"
+			}
+		},
+		"parameters": {
+			"containerName": {
+				"type": "string",
+				"defaultValue": "@dataset().containerName"
+			}
 		},
 		"annotations": [],
 		"type": "CosmosDbSqlApiCollection",

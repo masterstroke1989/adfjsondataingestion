@@ -5,6 +5,20 @@
 			"referenceName": "AzureDataLakeStorage1",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"sinkContainer": {
+				"type": "string",
+				"defaultValue": "@dataset().sinkContainer"
+			},
+			"folderPath": {
+				"type": "string",
+				"defaultValue": "@dataset().folderPath"
+			},
+			"fileName": {
+				"type": "string",
+				"defaultValue": "@dataset().fileName"
+			}
+		},
 		"annotations": [],
 		"type": "Json",
 		"typeProperties": {
