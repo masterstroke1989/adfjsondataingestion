@@ -24,7 +24,9 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"fileSystem": "customers"
+				"fileName": "@dataset().fileName",
+				"folderPath": "@dataset().folderPath",
+				"fileSystem": "@dataset().sinkContainer"
 			}
 		},
 		"schema": {}
