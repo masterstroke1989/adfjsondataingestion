@@ -3,18 +3,29 @@
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "ds_cosmos_src",
-			"type": "LinkedServiceReference"
+			"type": "LinkedServiceReference",
+			"parameters": {
+				"databaseName": "@linkedService().databaseName"
+			}
 		},
 		"parameters": {
 			"containerName": {
-				"type": "string"
+				"type": "string",
+				"defaultValue": "@dataset().containerName"
+			},
+			"databaseName": {
+				"type": "string",
+				"defaultValue": "@dataset().databaseName"
 			}
 		},
 		"annotations": [],
 		"type": "CosmosDbSqlApiCollection",
 		"schema": {},
 		"typeProperties": {
-			"collectionName": "@dataset().containerName"
+			"collectionName": {
+				"value": "@dataset().containerName",
+				"type": "Expression"
+			}
 		}
 	}
 }
