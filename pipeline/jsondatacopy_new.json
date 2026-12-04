@@ -12,7 +12,71 @@
 						"value": "@pipeline().parameters.copyConfig",
 						"type": "Expression"
 					},
-					"batchCount": 4
+					"batchCount": 4,
+					"activities": [
+						{
+							"name": "copydatafromcosmosdb",
+							"type": "Copy",
+							"dependsOn": [],
+							"policy": {
+								"timeout": "0.12:00:00",
+								"retry": 0,
+								"retryIntervalInSeconds": 30,
+								"secureOutput": false,
+								"secureInput": false
+							},
+							"userProperties": [],
+							"typeProperties": {
+								"source": {
+									"type": "CosmosDbSqlApiSource",
+									"preferredRegions": []
+								},
+								"sink": {
+									"type": "JsonSink",
+									"storeSettings": {
+										"type": "AzureBlobFSWriteSettings",
+										"copyBehavior": "MergeFiles"
+									},
+									"formatSettings": {
+										"type": "JsonWriteSettings"
+									}
+								},
+								"enableStaging": false
+							},
+							"inputs": [
+								{
+									"referenceName": "ds_cosmos_src",
+									"type": "DatasetReference",
+									"parameters": {
+										"containerName": {
+											"value": "@item().source",
+											"type": "Expression"
+										}
+									}
+								}
+							],
+							"outputs": [
+								{
+									"referenceName": "ds_adls_json_sink",
+									"type": "DatasetReference",
+									"parameters": {
+										"sinkContainer": {
+											"value": "@item().sink",
+											"type": "Expression"
+										},
+										"folderPath": {
+											"value": "@formatDateTime(utcNow(),'yyyy/MM/dd')",
+											"type": "Expression"
+										},
+										"fileName": {
+											"value": "@concat(item().sink,'_',formatDateTime(utcNow(),'yyyyMMddHHmmss'),'.json')",
+											"type": "Expression"
+										}
+									}
+								}
+							]
+						}
+					]
 				}
 			}
 		],
