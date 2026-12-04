@@ -95,7 +95,7 @@
 					},
 					{
 						"source": "payments-container",
-						"sink": "payment"
+						"sink": "payments"
 					},
 					{
 						"source": "product-container",
