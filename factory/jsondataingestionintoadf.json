@@ -1,0 +1,16 @@
+{
+	"name": "jsondataingestionintoadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "10d33d19-51d2-48e0-a786-d635fd61709b",
+		"tenantId": "a8def099-b945-44c4-accf-7559c050431d"
+	}
+}
