@@ -29,7 +29,8 @@
 							"typeProperties": {
 								"source": {
 									"type": "CosmosDbSqlApiSource",
-									"preferredRegions": []
+									"preferredRegions": [],
+									"detectDatetime": true
 								},
 								"sink": {
 									"type": "JsonSink",
