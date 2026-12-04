@@ -7,8 +7,7 @@
 		},
 		"parameters": {
 			"containerName": {
-				"type": "string",
-				"defaultValue": "@dataset().containerName"
+				"type": "string"
 			}
 		},
 		"annotations": [],
