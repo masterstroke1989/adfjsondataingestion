@@ -5,7 +5,7 @@
 			"referenceName": "ds_cosmos_src",
 			"type": "LinkedServiceReference",
 			"parameters": {
-				"databaseName": "@linkedService().databaseName"
+				"databaseName": "@dataset().databaseName"
 			}
 		},
 		"parameters": {
