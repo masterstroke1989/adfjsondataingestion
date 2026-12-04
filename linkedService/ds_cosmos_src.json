@@ -2,16 +2,17 @@
 	"name": "ds_cosmos_src",
 	"type": "Microsoft.DataFactory/factories/linkedservices",
 	"properties": {
-		"type": "CosmosDb",
 		"parameters": {
 			"databaseName": {
-				"type": "String"
+				"type": "String",
+				"defaultValue": "@dataset().databaseName"
 			}
 		},
+		"annotations": [],
+		"type": "CosmosDb",
 		"typeProperties": {
 			"connectionString": "AccountEndpoint=https://learning-cosmosdb-2026.documents.azure.com:443/;Database=@{linkedService().databaseName};",
-			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDcxQTIwNDY2LUY1NzYtNDk4Ni1BRTM4LTE3NjY5QTlDOTdGNF9jY2M4NmYyZi0xNjcwLTQ0N2YtYjhiZS00MWQwNDFiNzE4NGIiDQp9"
-		},
-		"annotations": []
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDcxQTIwNDY2LUY1NzYtNDk4Ni1BRTM4LTE3NjY5QTlDOTdGNF81ZmZkN2U5My1kYzQyLTQ2NTEtYTZmZi1mODM1ZjQ0NTlkYzEiDQp9"
+		}
 	}
 }
